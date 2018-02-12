@@ -44,6 +44,7 @@
 - [MailChimp](https://mailchimp.com/) (почтовая рассылка)
 - [GitHub](https://github.com) (хранилище, автоматизация, взаимодействие с другими разработчиками)
 - [YouTube](https://www.youtube.com) (видео)
+- [Trello](https://trello.com) (ведение заявок на доклады)
 
 ### Тонкости
 
