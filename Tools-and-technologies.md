@@ -10,7 +10,7 @@
 
 **Units tests:**
 * xUnit
-* Moq
+* [Moq](https://www.nuget.org/packages/moq/)
 * [FluentAssertions](http://fluentassertions.com/)
 
 **Dependency injection**:
