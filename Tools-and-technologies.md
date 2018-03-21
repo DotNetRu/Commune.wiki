@@ -18,7 +18,7 @@
 * Autofac 
 
 **Logging**:
-* [Microsoft.Extensions.Logging.ILogger<T>](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger-1?view=aspnetcore-2.0) (Описание [здесь](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?tabs=aspnetcore2x))
+* [Microsoft.Extensions.Logging.ILogger<<T>>](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.logging.ilogger-1?view=aspnetcore-2.0) (Описание [здесь](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?tabs=aspnetcore2x))
 * [Serilog](https://github.com/serilog/serilog-aspnetcore)
 
 **ORM**:
