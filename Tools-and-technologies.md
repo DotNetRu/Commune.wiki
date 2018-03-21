@@ -27,7 +27,7 @@
 **Database**:
 * Пока под вопросом
 
-Build:
+**Build**:
 * [Appveyour](https://www.appveyor.com/)
 
 **Deployment environment**:
