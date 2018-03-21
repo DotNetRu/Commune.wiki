@@ -1,1 +1,2 @@
 При разработке придерживаемся правил описанных в [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
+Также будут настройки для Resharper и StyleCop
