@@ -45,6 +45,7 @@
 - [GitHub](https://github.com) (хранилище, автоматизация, взаимодействие с другими разработчиками)
 - [YouTube](https://www.youtube.com) (видео)
 - [Trello](https://trello.com) (ведение заявок на доклады)
+- [Speaker Deck](https://speakerdeck.com/) (хранение слайдов)
 
 ### Тонкости
 
