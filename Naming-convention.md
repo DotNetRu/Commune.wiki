@@ -1,2 +1,2 @@
 При разработке придерживаемся правил описанных в [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines)
-Также будут настройки для Resharper и StyleCop
+Настройки правил для StyleCop и Resharper, находятся в [.editorconfig](https://github.com/DotNetRu/Server/blob/master/.editorconfig), [DotNetRu.Server.ruleset](https://github.com/DotNetRu/Server/blob/master/DotNetRu.Server.ruleset),[DotNetRu.Server.sln.DotSettings](https://github.com/DotNetRu/Server/blob/master/DotNetRu.Server.sln.DotSettings)
